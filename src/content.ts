@@ -609,7 +609,26 @@ export const formations: Formation[] = [
   },
 ];
 
-export const certifications: { intitule: string; organisme: string; annee: string; lien: string }[] = [];
+export const certifications: { intitule: string; organisme: string; annee: string; lien: string }[] = [
+  {
+    intitule: 'Elements of AI — formation suivie en entier',
+    organisme: "MinnaLearn, Université d'Helsinki & Sorbonne Université",
+    annee: '2025',
+    lien: 'https://certificates.mooc.fi/validate/pui99Ir3ubi',
+  },
+  {
+    intitule: 'Cloud Computing : AWS Fondamentaux — attestation de participation',
+    organisme: 'Orange Digital Center · Sonatel — programme Tech-Ki',
+    annee: '2026',
+    lien: '/certificates/certificat-aws-cloud-computing.pdf',
+  },
+  {
+    intitule: 'WiCE CTF 2026 — Women In Cybersecurity Education, certificat de participation',
+    organisme: 'Cyber221',
+    annee: '2026',
+    lien: '/certificates/certificat-wicectf-2026.pdf',
+  },
+];
 
 export const contact = {
   titre: 'Contact',
